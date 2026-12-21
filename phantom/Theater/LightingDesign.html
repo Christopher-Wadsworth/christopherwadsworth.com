@@ -337,16 +337,19 @@
 			<script src="../assets/js/util.js"></script>
 			
 			<script>
-			  // Load mednu
-				fetch('TheaterMenu.html')
-			    	.then(response => response.text())
-			    	.then(data => document.getElementById('menu').innerHTML = data);
-
-				            const script = document.createElement('script');
-           						 script.src = '../assets/js/main.js';
-            						document.body.appendChild(script);
-			</script>
-					
+			    fetch('TheaterMenu.html')
+			        .then(response => response.text())
+			        .then(data => {
+			            document.getElementById('menu').innerHTML = data;
+			        })
+			        .catch(error => console.error('Menu failed to load:', error))
+			        .finally(() => {
+			            const script = document.createElement('script');
+			            script.src = '../assets/js/main.js';
+			            document.body.appendChild(script);
+			        });
+			</script>	
+		
 	</body>
 </html>
 
