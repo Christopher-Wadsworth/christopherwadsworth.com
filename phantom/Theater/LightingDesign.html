@@ -37,14 +37,7 @@
 					</header>
 
 				<!-- Menu -->
-					<nav id="menu">
-						<h2>Menu</h2>
-						<ul>
-							<li><a href="/">Home</a></li>
-							<li><a href="/Theater">Theater Portfolios</a></li>
-						</ul>
-					</nav>
-
+					<div id="footer"></div>
 				<!-- Main -->
 					<div id="main">
 						<div class="inner">
@@ -64,6 +57,13 @@
 			
 
 		<!-- Scripts -->
+	<script>
+  // Load mednu
+  fetch('TheaterMenu.html')
+    .then(response => response.text())
+    .then(data => document.getElementById('menu').innerHTML = data);
+</script>
+							
 			<script src="../assets/js/jquery.min.js"></script>
 			<script src="../assets/js/browser.min.js"></script>
 			<script src="../assets/js/breakpoints.min.js"></script>
