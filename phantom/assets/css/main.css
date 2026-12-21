@@ -2990,7 +2990,6 @@ span {
 						
 						#header nav ul li a[href="#menu"]:hover:before {
 							opacity: 1;
-							color: #ffffff;
 						}
 						
 
@@ -3424,6 +3423,9 @@ span {
 #header {
 	margin-bottom: 0;
 }
-
+/* Menu Text White */
+#menu a {
+    color: #ffffff;
+}
 
 
