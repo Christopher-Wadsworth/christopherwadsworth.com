@@ -2896,13 +2896,13 @@ span {
 			}
 
 			#header .logo .symbol {
-				margin-right: 0.45em;
+				margin-right: 0.65em;
 			}
 
 				#header .logo .symbol img {
 					display: block;
-					width: 1em;
-					height: 1em;
+					width: 2em;
+					height: 2em;
 				}
 
 		#header nav {
