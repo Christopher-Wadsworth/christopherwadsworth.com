@@ -2716,13 +2716,11 @@ span {
 						margin-bottom: 0;
 					}
 
-			.tiles article.style0 > .image:before {
-				background-color: #;
-									body:not(.is-touch) .tiles article:hover > .image:before {
-						background-color: #FFFFFF;
-						opacity: 0.35;
-					}
+			.tiles article.style0 > .image::before,
+			.tiles article.style0 > .image::after {
+			    display: none;
 			}
+
 			.tiles article.style1 > .image:before {
 				background-color: #fff175;
 			}
@@ -3427,13 +3425,4 @@ span {
 #header {
 	margin-bottom: 0;
 }
-
-
-			.tiles article.style0 > .image:before {
-				background-color: #;
-									body:not(.is-touch) .tiles article:hover > .image:before {
-						background-color: #FFFFFF;
-						opacity: 0.35;
-					}
-			}
 
