@@ -1804,7 +1804,7 @@ span {
 	@media screen and (max-width: 736px) {
 
 		header p {
-			margin-top: -1em;
+			margin-top: 0em;
 		}
 
 	}
@@ -2878,7 +2878,7 @@ span {
 /* Header */
 
 	#header {
-		padding: 8em 0 0.1em 0 ;
+		padding: 8em 0 0.1em -.5em ;
 	}
 
 		#header .logo {
