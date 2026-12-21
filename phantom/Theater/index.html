@@ -156,6 +156,8 @@
 									</a>
 								</article>
 							</section>	
+						</div>
+					</div>
 				
 					<!-- Footer -->
 					<footer id="footer">
@@ -165,24 +167,26 @@
 							</ul>
 						</div>
 					</footer>
+			</div>
 
-			
 
 		<!-- Scripts -->
 
-<script>
-  // Load mednu
-  fetch('TheaterMenu.html')
-    .then(response => response.text())
-    .then(data => document.getElementById('menu').innerHTML = data);
-</script>
 
 			<script src="../assets/js/jquery.min.js"></script>
 			<script src="../assets/js/browser.min.js"></script>
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
 			<script src="../assets/js/main.js"></script>
+		
+			<script>
+			  // Load mednu
+			  fetch('TheaterMenu.html')
+			    .then(response => response.text())
+			    .then(data => document.getElementById('menu').innerHTML = data);
+			</script>
 
+		
 	</body>
 </html>
 
