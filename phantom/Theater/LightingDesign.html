@@ -335,13 +335,16 @@
 			<script src="../assets/js/browser.min.js"></script>
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
-			<script src="../assets/js/main.js"></script>
 			
 			<script>
 			  // Load mednu
 				fetch('TheaterMenu.html')
 			    	.then(response => response.text())
 			    	.then(data => document.getElementById('menu').innerHTML = data);
+
+				            const script = document.createElement('script');
+           						 script.src = '../assets/js/main.js';
+            						document.body.appendChild(script);
 			</script>
 					
 	</body>
