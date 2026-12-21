@@ -3427,9 +3427,13 @@ span {
 #header {
 	margin-bottom: 0;
 }
-/* Menu Text White */
-#menu a {
-    color: #ffffff;
-}
 
+
+			.tiles article.style0 > .image:before {
+				background-color: #;
+									body:not(.is-touch) .tiles article:hover > .image:before {
+						background-color: #FFFFFF;
+						opacity: 0.35;
+					}
+			}
 
