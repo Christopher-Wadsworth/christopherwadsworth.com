@@ -2906,13 +2906,13 @@ span {
 
 				#header .logo .symbol img {
 					display: block;
-					width: 2em;
-					height: 2em;
+					width: 2.25em;
+					height: 2.25em;
 				}
 			
 			#header	.title {
-					font-size: 2em;
-					font-weight: 600;
+					font-size: 1.8em;
+					font-weight: 400;
 				}
 
 			#header nav {
