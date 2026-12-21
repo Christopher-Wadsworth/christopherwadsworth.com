@@ -330,23 +330,18 @@
 
 		<!-- Scripts -->
 	
-		
+					
 			<script src="../assets/js/jquery.min.js"></script>
 			<script src="../assets/js/browser.min.js"></script>
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js"></script>
 			
 			<script>
 			    fetch('TheaterMenu.html')
 			        .then(response => response.text())
 			        .then(data => {
-			            document.getElementById('menu').innerHTML = data;
-			        })
-			        .catch(error => console.error('Menu failed to load:', error))
-			        .finally(() => {
-			            const script = document.createElement('script');
-			            script.src = '../assets/js/main.js';
-			            document.body.appendChild(script);
+			            document.querySelector('#menu > .inner').innerHTML = data;
 			        });
 			</script>	
 		
