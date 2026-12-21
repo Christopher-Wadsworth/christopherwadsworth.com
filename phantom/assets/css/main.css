@@ -2878,7 +2878,7 @@ span {
 /* Header */
 
 	#header {
-		padding: 8em 0 0.1em -.5em ;
+		padding: 8em 0 0.1em -.5 ;
 	}
 
 		#header .logo {
